@@ -1,0 +1,129 @@
+import type { Localized, SectionId } from "./site.types";
+
+interface UiStrings {
+  nav: Record<SectionId, Localized>;
+  languageToggle: {
+    label: Localized;
+  };
+  menu: {
+    open: Localized;
+    close: Localized;
+  };
+  whatsapp: {
+    cta: Localized;
+    aria: Localized;
+  };
+  actions: {
+    menu: Localized;
+    menuFull: Localized;
+    menuAria: Localized;
+    instagram: Localized;
+    instagramAria: Localized;
+  };
+  offerings: {
+    viewAll: Localized;
+  };
+  offeringDetail: {
+    back: Localized;
+    addToCart: Localized;
+    requestService: Localized;
+    whatsappIntro: Localized;
+  };
+  contact: {
+    phone: Localized;
+    email: Localized;
+    address: Localized;
+    hours: Localized;
+    detailsTitle: Localized;
+    formTitle: Localized;
+    nameLabel: Localized;
+    namePlaceholder: Localized;
+    messageLabel: Localized;
+    messagePlaceholder: Localized;
+    submit: Localized;
+  };
+  footer: {
+    rights: Localized;
+    follow: Localized;
+    sections: Localized;
+    legal: Localized;
+    privacy: Localized;
+    terms: Localized;
+    cookies: Localized;
+    designedBy: Localized;
+    agencyTagline: Localized;
+  };
+}
+
+export const ui: UiStrings = {
+  nav: {
+    hero: { es: "Inicio", en: "Home" },
+    offerings: { es: "Cervezas", en: "Beers" },
+    promo: { es: "El lugar", en: "The place" },
+    about: { es: "Nosotros", en: "About" },
+    contact: { es: "Visitanos", en: "Visit" },
+  },
+  languageToggle: {
+    label: { es: "Cambiar idioma", en: "Switch language" },
+  },
+  menu: {
+    open: { es: "Abrir menú", en: "Open menu" },
+    close: { es: "Cerrar menú", en: "Close menu" },
+  },
+  whatsapp: {
+    cta: { es: "Escribinos por WhatsApp", en: "Message us on WhatsApp" },
+    aria: { es: "Abrir chat de WhatsApp", en: "Open WhatsApp chat" },
+  },
+  actions: {
+    menu: { es: "Menú", en: "Menu" },
+    menuFull: { es: "Ver el menú", en: "See the menu" },
+    menuAria: {
+      es: "Abrir el menú en PDF",
+      en: "Open the menu PDF",
+    },
+    instagram: { es: "Seguinos en Instagram", en: "Follow us on Instagram" },
+    instagramAria: {
+      es: "Abrir Instagram de Ophelia",
+      en: "Open Ophelia's Instagram",
+    },
+  },
+  offerings: {
+    viewAll: { es: "Ver todos", en: "View all" },
+  },
+  offeringDetail: {
+    back: { es: "Volver", en: "Back" },
+    addToCart: { es: "Agregar al carrito", en: "Add to cart" },
+    requestService: { es: "Solicitar servicio", en: "Request service" },
+    whatsappIntro: { es: "¡Hola! Me interesa:", en: "Hi! I'm interested in:" },
+  },
+  contact: {
+    phone: { es: "Teléfono", en: "Phone" },
+    email: { es: "Email", en: "Email" },
+    address: { es: "Dirección", en: "Address" },
+    hours: { es: "Horarios", en: "Hours" },
+    detailsTitle: { es: "Pasá a vernos", en: "Come visit" },
+    formTitle: { es: "Dejanos tu mensaje", en: "Leave us a message" },
+    nameLabel: { es: "Nombre", en: "Name" },
+    namePlaceholder: { es: "¿Cómo te llamás?", en: "What's your name?" },
+    messageLabel: { es: "Mensaje", en: "Message" },
+    messagePlaceholder: {
+      es: "Contanos qué querés pedir…",
+      en: "Tell us what you'd like to order…",
+    },
+    submit: { es: "Enviar por WhatsApp", en: "Send via WhatsApp" },
+  },
+  footer: {
+    rights: { es: "Todos los derechos reservados.", en: "All rights reserved." },
+    follow: { es: "Seguinos", en: "Follow us" },
+    sections: { es: "Secciones", en: "Sections" },
+    legal: { es: "Legal", en: "Legal" },
+    privacy: { es: "Privacidad", en: "Privacy" },
+    terms: { es: "Términos", en: "Terms" },
+    cookies: { es: "Cookies", en: "Cookies" },
+    designedBy: { es: "Diseñado por", en: "Designed by" },
+    agencyTagline: {
+      es: "Agencia de Desarrollo de Software",
+      en: "Software Development Agency",
+    },
+  },
+};
